@@ -1,0 +1,1 @@
+Styleguides comes in many shapes, and should be easily accessible. With templates, you can generate your styleguide in as many formats such as HTML, PDF, Markdown, man pages. You can also write your own templates, if **estilo** doesn't already support it.
