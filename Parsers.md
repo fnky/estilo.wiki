@@ -8,13 +8,6 @@
 var css = require('css');
 var through = require('through2');
 
-function cssStream(content, options) {
-  var stream = through();
-  var ast = css.parse(content, options);
-  stream.write(ast);
-  return stream;
-}
-
 module.exports = function (options) {
   return through.obj(function (file, enc, callback) {
     if (file.isNull() || file.isDirectory()) {
